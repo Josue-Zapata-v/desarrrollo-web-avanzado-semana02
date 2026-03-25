@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Estudiantes</title>
+</head>
+<body>
+    <h1>Estudiantes y Notas</h1>
+
+    <table border="1">
+        <tr>
+            <th>Nombre</th>
+            <th>Nota</th>
+        </tr>
+
+        {{#each students}}
+        <tr>
+            <td>{{name}}</td>
+
+            {{#if (gt grade 15)}}
+                <td style="color: rgb(255, 0, 0);">{{grade}}</td>
+            {{else}}
+                <td>{{grade}}</td>
+            {{/if}}
+
+        </tr>
+        {{/each}}
+
+    </table>
+</body>
+</html>
